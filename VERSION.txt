@@ -1,0 +1,7 @@
+Tally Tote — Clear Intelligence
+Product build: 2.2.0
+Release date: 2026-12-27
+English purchase model: unchanged; 200,000 synthetic training sentences with the original 12,000-sentence held-out validation set.
+Bengali corpus: 300,000 unique synthetic shopping utterances (270,000 train / 15,000 validation / 15,000 test).
+Bengali runtime: separate numeric-role model and independent Bengali/Bangla-English parser; no third-party inference API.
+UI: preserved; no visual redesign or layout changes.
